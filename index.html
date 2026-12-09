@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111211"><meta name="description" content="Нить — пространство культурных открытий и связей">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>Нить — культурный навигатор</title>
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Нить — на главную"><span class="brand-mark"><i></i><i></i><i></i></span><span>нить</span></a>
+    <nav class="main-nav"><a class="active" href="#home">Исследовать</a><a href="#my-threads">Мои нити <b id="thread-count">0</b></a><a href="#about">О проекте</a></nav>
+    <button class="profile" title="Профиль">Л</button>
+  </header>
+  <main id="app">
+    <section class="hero" id="home">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ПРОСТРАНСТВО КУЛЬТУРНЫХ СВЯЗЕЙ</div>
+        <h1>У каждого открытия<br>есть <em>продолжение.</em></h1>
+        <p>Начни с того, что уже тебя заинтересовало. Дальше — нить приведёт.</p>
+        <form class="search-form" id="search-form"><span class="search-icon">⌕</span><input id="search-input" autocomplete="off" placeholder="Спектакль, книга, художник, музыка…" aria-label="Что хочешь исследовать?"><button type="submit">Начать исследование <span>↗</span></button></form>
+        <div class="suggestions"><span>МОЖНО НАЧАТЬ С</span><button data-topic="Гамлет">Гамлет</button><button data-topic="Русский авангард">Русский авангард</button><button data-topic="Джаз">Джаз</button><button data-topic="Мастер и Маргарита">Мастер и Маргарита</button></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="art-core">нить<span>✳</span></div><div class="art-label label-one">искусство</div><div class="art-label label-two">история</div><div class="art-label label-three">мысль</div><div class="art-label label-four">звук</div><svg viewBox="0 0 520 420" class="thread-svg"><path d="M22 320 C95 300 82 210 160 222 S240 300 280 204 S355 105 410 142 S462 190 500 92"/><path d="M160 222 C145 120 230 75 280 204"/><path d="M280 204 C330 280 385 300 450 270"/></svg></div>
+    </section>
+    <section class="editorial" id="discovery">
+      <div class="section-heading"><div><div class="eyebrow">НАЧНИ С ЛЮБОПЫТСТВА</div><h2>Куда ведут <em>нити</em></h2></div><p>Несколько точек входа — каждая открывает свой мир.</p></div>
+      <div class="discovery-grid">
+        <button class="discovery-card card-hamlet" data-topic="Гамлет"><span class="card-kicker">ТЕАТР · ЛИТЕРАТУРА</span><span class="card-title">Быть<br>или не быть</span><span class="card-bottom">Шекспир и вечный вопрос <b>↗</b></span></button>
+        <button class="discovery-card card-avant" data-topic="Русский авангард"><span class="card-kicker">ИСКУССТВО · XX ВЕК</span><span class="card-title">Мир,<br>который<br>можно собрать<br>заново</span><span class="card-bottom">Русский авангард <b>↗</b></span></button>
+        <button class="discovery-card card-jazz" data-topic="Джаз"><span class="card-kicker">МУЗЫКА · ИМПРОВИЗАЦИЯ</span><span class="card-title">Искусство<br>слушать<br>друг друга</span><span class="card-bottom">От блюза до авангарда <b>↗</b></span></button>
+        <button class="discovery-card card-bulgakov" data-topic="Мастер и Маргарита"><span class="card-kicker">КНИГА · МОСКВА</span><span class="card-title">Город,<br>в котором<br>возможно всё</span><span class="card-bottom">Булгаков и его Москва <b>↗</b></span></button>
+      </div>
+    </section>
+    <section class="partners-strip"><div class="partners-copy"><span class="eyebrow">КУЛЬТУРА НЕ ЖИВЁТ В ОДНОМ МЕСТЕ</span><h2>От идеи —<br><em>к живому опыту.</em></h2><p>В «Нити» можно будет находить события, книги, выставки, фильмы и музыку — и переходить к ним там, где они доступны.</p></div><div class="partner-tiles"><div><span>01</span><b>Театры<br>и события</b><small>афиша · билеты</small></div><div><span>02</span><b>Музеи<br>и коллекции</b><small>выставки · архивы</small></div><div><span>03</span><b>Книги<br>и издательства</b><small>издания · магазины</small></div><div><span>04</span><b>Музыка<br>и кино</b><small>аудио · видео</small></div></div></section>
+    <section class="thread-view hidden" id="thread-view"><div class="thread-top"><button class="back-link" id="back-home">← Все темы</button><div class="thread-actions"><button id="save-thread" class="outline-btn">＋ Сохранить нить</button><button id="open-map" class="outline-btn">Показать связи ◌</button></div></div><div class="thread-intro"><div class="eyebrow" id="thread-type">ВАША НИТЬ · ИССЛЕДОВАНИЕ</div><h1 id="thread-title">Гамлет</h1><p id="thread-description"></p><div class="pathline" id="pathline"></div></div><div id="research-board" class="research-board"></div><div class="branch-panel"><div><span class="eyebrow">НИТЬ МОЖЕТ ПРОДОЛЖИТЬСЯ</span><h2>Что зацепило <em>тебя?</em></h2><p>Выбери связь — и исследование пойдёт дальше. Исходная тема останется рядом.</p></div><div class="branch-actions" id="branch-actions"></div></div></section>
+    <section class="my-threads hidden" id="my-threads"><div class="section-heading"><div><div class="eyebrow">ТВОИ ОТКРЫТИЯ</div><h2>Мои <em>нити</em></h2></div><p>Сохранённые исследования можно продолжить в любой момент.</p></div><div id="saved-list" class="saved-list"></div></section>
+    <section class="about hidden" id="about"><div class="eyebrow">О ПРОЕКТЕ</div><h1>Не каталог.<br><em>Пространство связей.</em></h1><p>«Нить» помогает исследовать культуру не по списку и не по учебному плану, а вслед за собственным интересом. От одного произведения — к человеку, эпохе, образу, музыке, месту или неожиданной идее.</p><p>Каждая тема может стать началом. И куда бы ни завело любопытство, к исходной точке всегда можно вернуться.</p></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span>нить</span></a><span>Культура — это не отдельные точки. Это то, что между ними.</span><span class="footer-note">ДЕМО-ВЕРСИЯ · 2026</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal hidden" id="map-modal"><div class="modal-backdrop" data-close></div><div class="modal-card"><button class="modal-close" data-close>×</button><div class="eyebrow">КАРТА СВЯЗЕЙ</div><h2>Как переплетаются <em>смыслы</em></h2><div id="connection-map" class="connection-map"></div><p class="modal-note">Схема показывает возможные направления исследования, а не единственно верный маршрут.</p></div></div>
+  <script src="app.js"></script>
+</body></html>
